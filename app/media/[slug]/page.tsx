@@ -261,8 +261,44 @@ export default async function MediaArticlePage({ params }: PageProps) {
                     </div>
 
                     {/* Answer */}
-                    <div className="text-ink/80 text-base md:text-lg leading-relaxed font-sans">
-                      <p>{qa.answer}</p>
+                    <div className="text-ink/80 text-base md:text-lg leading-relaxed font-sans space-y-4">
+                      {qa.answer.split("\n\n").map((para, pIdx) => (
+                        <p key={pIdx} className="leading-relaxed">
+                          {para}
+                        </p>
+                      ))}
+                    </div>
+                  </div>
+                </Reveal>
+              ))}
+            </div>
+          )}
+
+          {/* Dedicated Sub-Sections / Group Portfolios (If Available) */}
+          {article.sections && article.sections.length > 0 && (
+            <div className="mt-14 pt-10 border-t border-gold/25 space-y-10">
+              <div className="flex items-center gap-2 mb-6">
+                <span className="w-2 h-2 rounded-full bg-gold inline-block" />
+                <h3 className="text-xs uppercase font-mono tracking-widest text-royal-950 font-bold">
+                  Archival Investigation &bull; Analysis &amp; Data
+                </h3>
+              </div>
+
+              {article.sections.map((section, sIdx) => (
+                <Reveal key={sIdx} delay={sIdx * 0.05}>
+                  <div className="bg-white p-6 md:p-8 rounded-xs border border-gold/20 shadow-xs">
+                    <div className="flex items-center gap-2 mb-4 pb-3 border-b border-gold/15">
+                      <span className="w-1.5 h-1.5 rounded-full bg-gold inline-block" />
+                      <h4 className="font-serif text-xl md:text-2xl text-royal-950 font-semibold">
+                        {section.heading}
+                      </h4>
+                    </div>
+                    <div className="space-y-4 text-ink/80 text-base md:text-lg leading-relaxed font-sans">
+                      {section.content.map((p, pIdx) => (
+                        <p key={pIdx} className="leading-relaxed whitespace-pre-line">
+                          {p}
+                        </p>
+                      ))}
                     </div>
                   </div>
                 </Reveal>

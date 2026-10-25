@@ -410,34 +410,113 @@
   },
   {
     "slug": "computers-today-july-1994",
-    "title": "Cover Story: The Tandon Example — Becoming an Elephant Among Asian Tigers in Exports",
-    "subtitle": "Computers Today Cover Feature Dissects How Manohar Lal Tandon Proved India Can Out-Compete Southeast Asian Hardware Giants",
+    "title": "Cover Story: “Commitment is What Carries You Through” — The Tandon Example",
+    "subtitle": "Computers Today Cover Feature & Exclusive Interview with Chairman M.L. Tandon: How India Can Become an Elephant Among Asian Tigers in Hardware Exports",
     "outlet": "Computers Today",
     "date": "July 1994",
-    "type": "feature",
+    "type": "interview",
+    "byline": "Computers Today Editorial",
     "pdfUrl": "/media/magazine/computers-today-july-1994.pdf",
     "metrics": [
       {
-        "label": "Group Exports",
+        "label": "Group Turnover (1993–94)",
+        "value": "₹215 Crore"
+      },
+      {
+        "label": "Hardware Exports",
         "value": "₹201 Crore"
       },
       {
-        "label": "Hardware Rank",
-        "value": "3rd in India, #1 in Exports"
+        "label": "Winchester Head Stacks",
+        "value": "18.5M Units"
       },
       {
-        "label": "Global OEM Base",
-        "value": "IBM, Apple, Compaq, Western Digital"
+        "label": "Stepper Motors Produced",
+        "value": "5.35M Units"
       }
     ],
-    "leadQuote": "India can become an elephant among Asian tigers in hardware exports. The Tandon Group has demonstrated that high precision and global scale are completely achievable from SEEPZ.",
+    "leadQuote": "I wanted to do something for my country. There is more of that than anything else. Opportunities come and go, but your personal commitment carries you through.",
     "paragraphs": [
-      "In an exhaustive cover feature, Computers Today presented the 'Tandon Example' as the benchmark blueprint for Indian economic liberalization and high-tech manufacturing.",
-      "While Indian industry had traditionally looked up to the Asian Tigers — Taiwan, Singapore, Hong Kong, and South Korea — for electronic hardware dominance, the Tandon Group proved that Indian manufacturing, anchored by disciplined cleanroom engineering and cost economics, could out-compete established East Asian players.",
-      "Led by Manohar Lal Tandon, the group reached ₹201 crore in pure hardware exports in 1993–94, operating advanced sub-assembly lines at SEEPZ Mumbai producing voice coil actuators, magnetic recording heads, and certified computer power supplies for the world's most demanding computer makers.",
-      "The feature commended Mr. Tandon's long-term vision of establishing high-density component manufacturing rather than superficial assembly, laying the groundwork for India's electronic self-reliance."
+      "Pivotal to the Indian operations of the Tandon band of companies is the golf-loving postgraduate electrical engineer from Purdue University, chairman M.L. Tandon, 55. His expertise, coupled with his brothers’ acumen and direct clout in the West, is the backbone of the group operations. But the ex-IBMer is generally not vociferous. In this exhaustive cover interview with Computers Today, he reflects on building India's premier export manufacturing powerhouse from SEEPZ.",
+      "“India can become an elephant among ‘Asian tigers’ in hardware exports,” declared the Computers Today cover feature, examining how the Tandon Group proved that Indian manufacturing, anchored by disciplined cleanroom engineering, customer devotion, and competitive cost economics, could out-compete established Southeast Asian giants."
     ],
-    "sourceNote": "Computers Today Cover Story, July 1994, Pages 24–30."
+    "qaList": [
+      {
+        "question": "What was your first breakthrough?",
+        "answer": "Computer business was the domain of very large R&D-oriented companies when we started, and the revolution for PCs was coming. We were a participant of that, since Tandon, USA had developed a recording head which was very competitive, and with our ability of bringing that to India, and with Indian techniques and infrastructure we were able to make that still cheaper. So we had two advantages—a very good design and a very good manufacturing base—and that is how we started. It was a breakthrough for the computer industry. During the process, the industry started realising that the market is very price elastic and if you bring the price down, the market increases.\n\nEarlier, high prices of computers didn’t matter much because those who needed it had to buy it. But when prices started coming down, more started saying: “Yes, I can afford it.” Hardware prices came down and software companies came into the picture. We started in 1978 and right through we have been viewing India as a low-cost manufacturing base."
+      },
+      {
+        "question": "How were you different from the others, then?",
+        "answer": "We did not follow the herd behaviour. Companies in India were making money by imports. You either had a licence or became a company’s representative. Some even did the screwdriver-technology business of importing and manufacturing and then selling it. We said that India should be a net exporter and that’s when we selected the product and the site as SEEPZ, paving the entry of foreign exchange and technology. And I think we have been very successful in that."
+      },
+      {
+        "question": "Why is there practically no competition for you in the country today?",
+        "answer": "Here, the return on investment is not better in exports, in the sense that the amount of effort you put in is not proportionate to the returns you get. The number of hours put in and the hard work our team does—if we had put in the local market—we would have been a lot more successful. Then, you must have the capability and reputation to participate in the international market. No one is going to buy from you just because you are there. You have to have the ability to convince the customer that I am serious and, come what may, I will provide prompt and better services.\n\nI have personally taken a shipment in my car to the airport to see the customer does not get hurt, because there was a transporters’ strike. Some people may say, “…how does it matter when I can send it tomorrow.” So a high degree of customer satisfaction has to be part of the system and it needs total commitment from all sections of the staff."
+      },
+      {
+        "question": "A brief on your company’s history…",
+        "answer": "The first product we started manufacturing was cable harness assemblies. We saw in India the potential to be a net exporter. And perhaps a part of that was my personal commitment. I wanted to do something in my country and say, “Yes, India can do it.” There is more of that than anything else. Opportunities may come and go, but your personal commitment is what carries you through.\n\nNext came harness assemblies, which was supposed to be a very mundane job. Then we went on to making heads in which we were very successful. We made 200,000 heads per month, the bulk of which went to IBM. After that we started manufacturing stepper motors. We were making heads, the most important component of the floppy drive. The second most expensive and important component was the motor. We took the technology from a Hitachi subsidiary and formed a company by the name of Tandon Motors. This technology changed and the business went down. Now, we are in the process of coming out with a new series of motors."
+      },
+      {
+        "question": "What after heads?",
+        "answer": "We got into making floppy disk drives in very large volumes. Tandon Corp., USA was one of the companies which pioneered the floppy disk drive at a low cost. People used to laugh when we said floppies would be available at 30 dollars when they cost $400 to $500 to start with.\n\nWhen I made heads I supplied to just about everybody in the business. Today I have the best of companies as customers for the head business. Nobody in India can claim to have such a client list, and even for the US-developed countries it is a very impressive list. To create that kind of an environment where even Indians did not believe in India, let alone foreigners, is what I call an achievement. And it is a matter of pride to be an Indian."
+      },
+      {
+        "question": "What were the reasons for your revenues dipping in 1991–92?",
+        "answer": "Everything has a limited life and goes through changes. Success lies in understanding them and in making the changes. But it all depends on market conditions. 1991–92 was basically a transition period. The product changed, and in business it takes time to get the quality certificate from the customer. Introducing new products takes time. It happens that we do not react in time and technology changed. So, we had to work hard enough to spring back. And we are also subject to international business conditions. If the market goes down, we obviously go down with it and, in addition, it also depends on our performance. If the customers are not happy they find somebody else.\n\nWhat affected most was India’s going through a crisis three years ago. We were on the brink of bankruptcy when it came to foreign exchange, and our business suffered heavily. Since we do not have the necessary input (raw material) in the country, we have to depend on it from outside. We could not import anything. So, we could not export anything either, and the revenues fell while reputation went down. I always worry more about reputation than revenues, because revenues can be built up but reputation takes a long time to build."
+      },
+      {
+        "question": "Which are your focus areas now?",
+        "answer": "We used to make floppies. We made computers but we are making less these days. Now we are focussing on power supplies, heads and motors."
+      },
+      {
+        "question": "You make components of the CPU for the computer and assemble the whole system. Why are you not getting into manufacturing monitors and keyboards?",
+        "answer": "I am not a “me too” kind of a guy who says, “Yes, I also make the monitor.” If I do it, I would want to do it right and on a large scale. And right now we do not have the space available. Recently, we have set up a unit in NEPZ. I am seriously contemplating a new product in the Madras factory and if this comes through, we would probably double our revenues in one year."
+      },
+      {
+        "question": "Have your years at IBM helped you in your business?",
+        "answer": "It is not so much of technology that I got from IBM. The sense of commitment and professionalism to customers was more of what I got from it: how to manage, how to handle and, not to forget, the exposure. I cannot bank on a technology that changes. If I did, I would be out of this business. But I did get the skills one gets from working in a multinational environment. Respect for an individual was one of the big things I learnt there. Pay for performance and promote from within were very useful concepts which have come handy."
+      }
+    ],
+    "sections": [
+      {
+        "heading": "The Spread of Tandon: Group Structure & Export Performance",
+        "content": [
+          "The Computers Today feature mapped Tandon operations under three broad international areas: International sales, service, marketing, application engineering, and international purchase offices (California, UK, and Singapore); Manufacturing, exports, and product development (SEEPZ Bombay, MEPZ Madras, and NEPZ); and Indian domestic market sales, service, and manufacturing.",
+          "Associated companies and facilities included Tandon Associates (California & UK), Golden Systems Inc. (California & Sri Lanka), Tandon Asia Pacific Pte. Ltd. (Singapore), Tantek Magnetics (California), Ultra Tek Devices Ltd. (Bombay-SEEPZ and Madras-MEPZ), Tancom Electronics (Bombay-SEEPZ and NEPZ), Advance Technology Devices (Bombay-SEEPZ), Tandon Motors Pvt. Ltd. (Bombay-SEEPZ), Modular Electronics (I) Pvt. Ltd. (Madras-MEPZ), Memory Electronics (Nasik), Pentax Engineering (Bombay), Golden Computers (Bombay), and Ideal Electronics (Indore).",
+          "Of the Rs 215 crore group turnover that year, the highest grosser within the group was Ultra Tek Devices Ltd. (SEEPZ), which posted sales of Rs 75.52 crore (Rs 75.39 crore in pure exports). Advance Technology Devices, with Rs 68.93 crore sales (all exports), and Tancom Electronics with Rs 47.16 crore were next in succession."
+        ]
+      },
+      {
+        "heading": "SEEPZ as the Main Base & Motor Collaboration",
+        "content": [
+          "“When the Tandons commenced operations, computer business was the domain of very large companies with sound R&D. We realised the potential of cost-effective infrastructure in India and selected SEEPZ as the site to make low-cost products. I had a personal commitment to prove to the world that Indians could also make internationally-competitive products,” reminisced M.L. Tandon.",
+          "Double-sided heads, patented by Tandon, US, were produced in volume and for the initial years brought in the major portion of group grossings. A follow-on from heads—the most critical component of the floppy disk drive—was the stepper motor. Technology for this was obtained from Japan Servo Co. Ltd., a Hitachi subsidiary, forming Tandon Motors Pvt. Ltd. with an annual capacity of up to 1.5 million motors. Brushless DC motors followed, supplying tape drives, XY plotters, and precision medical equipment."
+        ]
+      },
+      {
+        "heading": "Empowering the PC: Power Supplies for Global Tech Leaders",
+        "content": [
+          "Ninety percent of Tandon’s power supplies go to the worldwide personal computer market. Switched-mode power supplies (SMPS) of 10 to 300 watt capacity are produced at SEEPZ (monthly turnover of 200,000 units) and MEPZ (75,000 per month). Tandon has shipped custom-designed units to IBM, Olivetti, Compaq, Nokia Data / International Computers Ltd. (ICL), Hewlett-Packard, and Fujitsu.",
+          "Ultra-Tek Devices Ltd., which churned out more than 1,075,000 units in 1993–94 (compared with 10,023 in 1985–86 and 147,143 in 1990–91), holds international approvals from safety agencies including UL, Compass, TÜV-PSQA, ISO-9002, and NORDIC."
+        ]
+      },
+      {
+        "heading": "Onto the 1 GB Head Stack & Hardware Leadership",
+        "content": [
+          "Manufacture of the Winchester head stack commenced in the early 1980s with 2 MB drive models for 5¼-inch HDDs, scaling rapidly through 40 MB, 80 MB, 120 MB, 340 MB, 540 MB, and up to the 1 GB model entering volume production that month.",
+          "“The Tandons have shown a clear-cut methodology to success in this field. Their example, as shown, is not easy to emulate. However, what is reconfirmed is that India presents ample opportunities as a viable manufacturing base for labour-intensive production, provided quality is not compromised and one eye is constantly trained on market changes. The Asian Tigers are what they are today because they worked on these basics. If the Tandon example is taken as a role model and a whole industry grows along these lines, it would be a big step towards making India an elephant among the Asian Tigers.”"
+        ]
+      },
+      {
+        "heading": "Tandon Group Company Profiles & Production Volumes",
+        "content": [
+          "• Tancom Electronics (Est. 1982, SEEPZ Bombay):\nProducts: Winchester head stacks (non-contact recording heads) and voice coils. Capacity: 450,000 head stacks, 7,200,000 voice coils per annum. Customers: Seagate, Western Digital, Conner, Syquest. Sales: Rs 48.74 crore (+111.9% growth).\n\n• Advance Technology Devices (Est. 1985, SEEPZ Bombay):\nProducts: Winchester head stacks. 60,000 sq. ft. Capacity: 750,000 units. Customers: IBM, Seagate, Western Digital, Syquest. Sales: Rs 70.00 crore (+74.8% growth).\n\n• Ultra Tek Devices Ltd. (Est. 1985, SEEPZ Bombay & MEPZ Madras):\nProducts: Switched-mode power supplies (SMPS), DC-to-DC converters, AC adaptors. 135,000 sq. ft. Capacity: 4,000,000 SMPS units/year. Customers: IBM, Compaq, Olivetti, Golden Power, Fujitsu. Sales: Rs 76.30 crore (+31.5% growth).\n\n• Tandon Motors Pvt. Ltd. (Est. 1981, SEEPZ Bombay):\nProducts: Stepper motors in technical collaboration with Japan Servo Co. Ltd. (Hitachi subsidiary). Capacity: 12,000,000 units. Customers: Kollmorgen, Tandon USA, Modi Xerox. Sales: Rs 0.64 crore (+146.2% growth).\n\n• Modular Electronics (I) Pvt. Ltd. (Est. 1986, MEPZ Madras):\nProducts: Winchester head stacks, voice coils, power supplies. Customers: IBM, Compaq, Seagate, Western Digital, Maxtor. Sales: Rs 8.52 crore.\n\n• Eastern Peripherals Ltd. (Est. 1982, SEEPZ Bombay):\nProducts: Floppy disk drives and computer systems. Capacity: 500,000 FDDs, 100,000 systems. Sales: Rs 9.90 crore.",
+          "Historical Production Volumes Recorded in Feature:\n• Winchester head stacks & voice coils: 18,496,389 units\n• Stepper motors: 5,351,926 units\n• Switched-Mode Power Supplies (SMPS): 2,472,467 units\n• Floppy disk drives: 1,954,179 units\n• Computer systems: 121,684 units"
+        ]
+      }
+    ],
+    "sourceNote": "Source: Computers Today, Cover Feature & Interview, July 1994, scanned PDF, pages 1–6. Transcribed and curated with full archival fidelity."
   },
   {
     "slug": "computers-today-july-1997",

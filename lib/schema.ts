@@ -95,6 +95,11 @@ export const MediaArticleMetricSchema = z.object({
   value: z.string(),
 });
 
+export const MediaArticleSectionSchema = z.object({
+  heading: z.string(),
+  content: z.array(z.string()),
+});
+
 export const MediaArticleSchema = z.object({
   slug: z.string(),
   title: z.string(),
@@ -118,6 +123,7 @@ export const MediaArticleSchema = z.object({
       })
     )
     .optional(),
+  sections: z.array(MediaArticleSectionSchema).optional(),
   sourceNote: z.string().optional(),
 });
 
