@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import Image from "next/image";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
@@ -94,13 +95,20 @@ export default function Navbar() {
         role="banner"
       >
         <div className="mx-auto flex h-16 max-w-[1200px] items-center justify-between px-5 sm:px-8 lg:px-12">
-          {/* Wordmark */}
+          {/* Brand Logo */}
           <Link
             href="/"
-            className="font-serif text-xl font-semibold tracking-tight text-white"
+            className="flex items-center shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold rounded-xs"
             aria-label={`${site.siteName} — home`}
           >
-            {site.siteName}
+            <Image
+              src="/images/mlt-logo.png"
+              alt={site.siteName}
+              width={1007}
+              height={308}
+              priority
+              className="h-9 sm:h-10 w-auto object-contain"
+            />
           </Link>
 
           {/* Desktop navigation */}
