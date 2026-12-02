@@ -79,7 +79,6 @@ export const site = {
     { label: "Ventures", href: "/ventures" },
     { label: "Achievements", href: "/achievements" },
     { label: "Media", href: "/media" },
-    { label: "Contact", href: "/contact" },
   ],
   pages: {
     ventures: { intro: "Five decades of building foundational electronics manufacturing, precision engineering, and technology incubation enterprises." },

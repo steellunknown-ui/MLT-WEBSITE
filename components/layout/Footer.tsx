@@ -81,12 +81,12 @@ export default function Footer() {
             </p>
             <ul className="flex flex-col gap-2" role="list">
               <li>
-                <Link
-                  href="/contact"
+                <a
+                  href="#contact-modal"
                   className="font-sans text-sm text-white/60 transition-colors duration-200 hover:text-white"
                 >
                   Contact Office &rarr;
-                </Link>
+                </a>
               </li>
             </ul>
           </div>

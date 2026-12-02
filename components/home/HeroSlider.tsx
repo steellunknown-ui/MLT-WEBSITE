@@ -30,7 +30,7 @@ const SLIDES: HeroSlide[] = [
       "A veteran of India's electronics manufacturing and export industry, founder of the Tandon Group, and lifelong champion of technological self-reliance.",
     objectPosition: "object-[48%_center] sm:object-[30%_center] md:object-left lg:object-left",
     primaryCta: { label: "Read the Journey", href: "/journey" },
-    secondaryCta: { label: "Get in touch", href: "/contact" },
+    secondaryCta: { label: "Get in touch", href: "#contact-modal" },
   },
   {
     id: "slide-2",
