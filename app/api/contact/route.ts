@@ -3,19 +3,54 @@ import { Resend } from "resend";
 import { z } from "zod";
 
 const ContactSchema = z.object({
-  name: z.string().min(2, "Name must be at least 2 characters"),
-  email: z.string().email("Invalid email address"),
-  organization: z.string().optional(),
-  subject: z.string().min(2, "Please select or specify an enquiry category"),
-  message: z.string().min(10, "Message must be at least 10 characters"),
-  honeypot: z.string().optional(), // Bot trap
+  name: z.string().trim().min(2, "Name must be at least 2 characters").max(120, "Name is too long"),
+  email: z.string().trim().email("Invalid email address").max(254, "Email is too long"),
+  organization: z.string().trim().max(160, "Organization name is too long").optional(),
+  subject: z.string().trim().min(2, "Please select or specify an enquiry category").max(160, "Subject is too long"),
+  message: z.string().trim().min(10, "Message must be at least 10 characters").max(5000, "Message is too long"),
+  honeypot: z.string().max(100).optional(), // Bot trap
 });
+
+function escapeHtml(unsafe: string): string {
+  return unsafe
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;")
+    .replace(/'/g, "&#39;");
+}
+
+// Simple per-instance sliding-window rate limiter (5 requests per 10 minutes per IP)
+const RATE_LIMIT_WINDOW_MS = 10 * 60 * 1000;
+const RATE_LIMIT_MAX = 5;
+const ipHits = new Map<string, number[]>();
+
+function isRateLimited(ip: string): boolean {
+  const now = Date.now();
+  const timestamps = (ipHits.get(ip) ?? []).filter((t) => now - t < RATE_LIMIT_WINDOW_MS);
+  if (timestamps.length >= RATE_LIMIT_MAX) {
+    ipHits.set(ip, timestamps);
+    return true;
+  }
+  timestamps.push(now);
+  ipHits.set(ip, timestamps);
+  return false;
+}
 
 const RECIPIENT_EMAIL = process.env.CONTACT_RECIPIENT_EMAIL || "deepnarayan1982@gmail.com";
 const FROM_EMAIL = process.env.RESEND_FROM_EMAIL || "Tandon Group Enquiry <onboarding@resend.dev>";
 
 export async function POST(request: Request) {
   try {
+    const forwardedFor = request.headers.get("x-forwarded-for");
+    const clientIp = forwardedFor?.split(",")[0]?.trim() || request.headers.get("x-real-ip") || "unknown";
+    if (isRateLimited(clientIp)) {
+      return NextResponse.json(
+        { success: false, error: "Too many requests. Please wait a few minutes before trying again." },
+        { status: 429 }
+      );
+    }
+
     const body = await request.json();
 
     // 1. Bot check: Honeypot must be empty
@@ -98,29 +133,29 @@ export async function POST(request: Request) {
             <div class="content">
               <div class="field">
                 <div class="label">Sender Name</div>
-                <div class="value">${name}</div>
+                <div class="value">${escapeHtml(name)}</div>
               </div>
               <div class="field">
                 <div class="label">Email Address</div>
-                <div class="value"><a href="mailto:${email}" style="color: #06122e; text-decoration: underline;">${email}</a></div>
+                <div class="value"><a href="mailto:${escapeHtml(email)}" style="color: #06122e; text-decoration: underline;">${escapeHtml(email)}</a></div>
               </div>
               ${
                 organization
                   ? `
               <div class="field">
                 <div class="label">Organization / Affiliation</div>
-                <div class="value">${organization}</div>
+                <div class="value">${escapeHtml(organization)}</div>
               </div>
               `
                   : ""
               }
               <div class="field">
                 <div class="label">Enquiry Category</div>
-                <div class="value">${subject}</div>
+                <div class="value">${escapeHtml(subject)}</div>
               </div>
               <div class="field">
                 <div class="label">Message</div>
-                <div class="message-box">${message}</div>
+                <div class="message-box">${escapeHtml(message)}</div>
               </div>
             </div>
             <div class="footer">
@@ -166,7 +201,7 @@ export async function POST(request: Request) {
     if (emailResponse.error) {
       console.error("[Contact API] Resend error:", emailResponse.error);
       return NextResponse.json(
-        { success: false, error: emailResponse.error.message },
+        { success: false, error: "Unable to send message right now. Please try again later." },
         { status: 500 }
       );
     }
@@ -176,10 +211,10 @@ export async function POST(request: Request) {
       id: emailResponse.data?.id,
       message: "Your message has been delivered to the Chairman's office.",
     });
-  } catch (error: any) {
+  } catch (error: unknown) {
     console.error("[Contact API] Unexpected error:", error);
     return NextResponse.json(
-      { success: false, error: error.message || "Internal server error" },
+      { success: false, error: "Unable to process your request. Please try again later." },
       { status: 500 }
     );
   }

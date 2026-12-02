@@ -32,6 +32,9 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   return {
     title: `${article.title} - ${article.outlet} | ${site.founderName}`,
     description: article.subtitle || article.leadQuote || article.paragraphs[0],
+    alternates: {
+      canonical: `/media/${article.slug}`,
+    },
     openGraph: {
       title: `${article.title} - ${article.outlet}`,
       description: article.subtitle || article.leadQuote || article.paragraphs[0],

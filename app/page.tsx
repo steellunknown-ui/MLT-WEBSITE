@@ -1,6 +1,5 @@
 import { site } from "@/lib/site";
 import { getVentures, getAchievements, getProducts } from "@/lib/content";
-import Button from "@/components/ui/Button";
 import Reveal from "@/components/ui/Reveal";
 import ImageLightbox from "@/components/ui/ImageLightbox";
 import Image from "next/image";
@@ -32,7 +31,7 @@ export default function HomePage() {
   const products = getProducts();
 
   return (
-    <main>
+    <div className="page-wrapper">
       {/* 1. HERO SLIDER */}
       <HeroSlider />
 
@@ -420,6 +419,6 @@ export default function HomePage() {
           </Reveal>
         </div>
       </section>
-    </main>
+    </div>
   );
 }

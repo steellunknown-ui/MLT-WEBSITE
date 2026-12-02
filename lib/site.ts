@@ -6,7 +6,7 @@ export const site = {
   tagline: "Building Indian electronics manufacturing since the 1970s.",
   description:
     "Manohar Lal Tandon is the Chairman of the Tandon Group and a veteran of India's electronics manufacturing and export industry.",
-  url: "[CONFIRM: domain]",
+  url: "https://mltandon.com",
   socials: { linkedin: "" },
   stats: [
     { value: "1963", label: "IBM San Jose Development Laboratory, Silicon Valley" },
